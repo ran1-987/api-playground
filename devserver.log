@@ -1,0 +1,108 @@
+
+> open-api-explorer@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names                   |  Raw size
+main.js             | main                    |  96.97 kB | 
+styles.css          | styles                  |  70.04 kB | 
+chunk-JW2ZS5UR.js   | -                       |  48.31 kB | 
+chunk-XM5B6GWT.js   | -                       |  11.36 kB | 
+chunk-AYO34ZAB.js   | -                       |   8.61 kB | 
+chunk-RRCNH2JE.js   | -                       |   8.33 kB | 
+chunk-DO6PAHCX.js   | -                       |   4.15 kB | 
+chunk-IFXPX426.js   | -                       |   3.98 kB | 
+chunk-M5WOQWJ6.js   | -                       |   3.63 kB | 
+chunk-MEPQVPDE.js   | -                       |   3.01 kB | 
+chunk-DAXXLP3W.js   | -                       |   2.49 kB | 
+chunk-N7TIIM67.js   | -                       |   1.80 kB | 
+
+                    | Initial total           | 262.68 kB
+
+Lazy chunk files    | Names                   |  Raw size
+chunk-MPFL365U.js   | playground-component    | 111.10 kB | 
+chunk-FSJ4TNFK.js   | api-details-component   |  50.44 kB | 
+chunk-LZ5E7V6J.js   | explorer-component      |  44.33 kB | 
+chunk-ZZMKRMUE.js   | dashboard-component     |  31.58 kB | 
+chunk-6V3MJ6DW.js   | -                       |  22.65 kB | 
+chunk-GS6XYLM6.js   | -                       |  16.72 kB | 
+chunk-TJKKVILK.js   | -                       |  15.35 kB | 
+chunk-SQCVBJ6Y.js   | settings-component      |  13.92 kB | 
+chunk-MWFKYWYA.js   | category-page-component |   9.86 kB | 
+chunk-CIOT2YWX.js   | recent-component        |   8.89 kB | 
+chunk-GD27QTIT.js   | favorites-component     |   7.51 kB | 
+chunk-25QL5E6A.js   | categories-component    |   7.30 kB | 
+chunk-YU6RPCQ6.js   | -                       |   7.19 kB | 
+chunk-LHF6IKQ2.js   | -                       |   6.83 kB | 
+chunk-SBRQHXDN.js   | -                       |   6.15 kB | 
+...and 6 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [6.493 seconds] - 2026-08-15T21:48:00.302Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names                   |  Raw size
+main.js             | main                    |  96.97 kB | 
+styles.css          | styles                  |  70.04 kB | 
+chunk-JW2ZS5UR.js   | -                       |  48.31 kB | 
+chunk-XM5B6GWT.js   | -                       |  11.36 kB | 
+chunk-AYO34ZAB.js   | -                       |   8.61 kB | 
+chunk-RRCNH2JE.js   | -                       |   8.33 kB | 
+chunk-DO6PAHCX.js   | -                       |   4.15 kB | 
+chunk-IFXPX426.js   | -                       |   3.98 kB | 
+chunk-M5WOQWJ6.js   | -                       |   3.63 kB | 
+chunk-MEPQVPDE.js   | -                       |   3.01 kB | 
+chunk-DAXXLP3W.js   | -                       |   2.49 kB | 
+chunk-N7TIIM67.js   | -                       |   1.80 kB | 
+
+                    | Initial total           | 262.68 kB
+
+Lazy chunk files    | Names                   |  Raw size
+chunk-MPFL365U.js   | playground-component    | 111.10 kB | 
+chunk-FSJ4TNFK.js   | api-details-component   |  50.44 kB | 
+chunk-LZ5E7V6J.js   | explorer-component      |  44.33 kB | 
+chunk-ZZMKRMUE.js   | dashboard-component     |  31.58 kB | 
+chunk-6V3MJ6DW.js   | -                       |  22.65 kB | 
+chunk-GS6XYLM6.js   | -                       |  16.72 kB | 
+chunk-TJKKVILK.js   | -                       |  15.35 kB | 
+chunk-SQCVBJ6Y.js   | settings-component      |  13.92 kB | 
+chunk-MWFKYWYA.js   | category-page-component |   9.86 kB | 
+chunk-CIOT2YWX.js   | recent-component        |   8.89 kB | 
+chunk-GD27QTIT.js   | favorites-component     |   7.51 kB | 
+chunk-25QL5E6A.js   | categories-component    |   7.30 kB | 
+chunk-YU6RPCQ6.js   | -                       |   7.19 kB | 
+chunk-LHF6IKQ2.js   | -                       |   6.83 kB | 
+chunk-SBRQHXDN.js   | -                       |   6.15 kB | 
+...and 6 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [0.271 seconds] - 2026-08-15T21:49:24.093Z
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 96.92 kB | 
+
+Application bundle generation complete. [1.471 seconds] - 2026-08-15T22:01:15.367Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 96.97 kB | 
+
+Application bundle generation complete. [0.214 seconds] - 2026-08-15T22:01:46.306Z
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 97.17 kB | 
+
+Application bundle generation complete. [0.648 seconds] - 2026-08-16T01:10:59.471Z
+
+Page reload sent to client(s).
