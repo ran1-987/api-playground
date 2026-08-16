@@ -1,0 +1,1 @@
+import{B as O,Gt as hn,er as zt}from"./chunk-Cw8d-06f.js";var a=20;var i=class e{entries=hn([]);count=zt(()=>this.entries().length);add(r){this.entries.update(t=>[r,...t].slice(0,a))}clear(){this.entries.set([])}static ɵfac=function(t){return new(t||e)};static ɵprov=O({token:e,factory:e.ɵfac,providedIn:`root`})};export{i as t};

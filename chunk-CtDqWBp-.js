@@ -1,0 +1,1 @@
+import{Kt as hp,V as Oe,dn as mr,it as Tp}from"./chunk-Cw8d-06f.js";var p=class n{class=Oe(`h-4 w-24`);static ɵfac=function(e){return new(e||n)};static ɵcmp=mr({type:n,selectors:[[`app-skeleton`]],inputs:{class:[1,`class`]},decls:1,vars:2,consts:[[1,`skeleton`]],template:function(e,i){e&1&&hp(0,`div`,0),e&2&&Tp(i.class())},encapsulation:2})};export{p as t};
